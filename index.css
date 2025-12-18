@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  --color-gray-750: #3f3f46;
+  --color-gray-800: #27272a;
+  --color-gray-850: #18181b;
+  --color-gray-900: #18181b;
+  --color-gray-950: #09090b;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 5px;
+  border: 2px solid #18181b;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer components {
+  .markdown-body h1 {
+    @apply text-3xl font-bold mb-4 mt-6 text-zinc-100;
+  }
+  .markdown-body h2 {
+    @apply text-2xl font-semibold mb-3 mt-5 text-zinc-200;
+  }
+  .markdown-body h3 {
+    @apply text-xl font-semibold mb-2 mt-4 text-zinc-300;
+  }
+  .markdown-body p {
+    @apply mb-4 leading-relaxed text-zinc-300;
+  }
+  .markdown-body pre {
+    @apply mb-6 bg-transparent p-0 border-none;
+  }
+  .markdown-body code {
+    font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+    @apply bg-white/10 px-1.5 py-1 rounded text-sm text-zinc-200;
+  }
+  .markdown-body pre code {
+    @apply bg-transparent p-0 text-inherit;
+  }
+  .markdown-body hr {
+    @apply border-zinc-700 my-8;
+  }
+  .markdown-body ul {
+    @apply list-disc pl-6 mb-4 text-zinc-300;
+  }
+  .markdown-body ol {
+    @apply list-decimal pl-6 mb-4 text-zinc-300;
+  }
+  .markdown-body blockquote {
+    @apply border-l-4 border-zinc-600 pl-4 text-zinc-400 mb-4 italic bg-white/5 py-2;
+  }
+}

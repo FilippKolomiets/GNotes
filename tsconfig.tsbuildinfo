@@ -1,0 +1,1 @@
+{"root":["./app.tsx","./index.tsx","./tailwind.config.js","./types.ts","./vite.config.ts","./entities/storecontext.tsx","./features/noteeditormodal.tsx","./features/sidebar.tsx","./shared/icons.tsx","./shared/utils.ts","./shared/components/codeblock.tsx","./shared/components/contextmenu.tsx","./shared/components/modal.tsx","./widgets/chatarea.tsx"],"version":"5.8.3"}
